@@ -29,7 +29,7 @@
 | Projekt | Beskrivning |
 |---|---|
 | [**kql-custom-detections**](https://github.com/samuellarsson/kql-custom-detections) | Custom detection-regler i KQL för Microsoft Defender XDR och Sentinel, mappade mot MITRE ATT&CK och validerade mot 30 dagars baseline |
-| **LLM-server** *([kommer snart](https://github.com/SamuelLarsson/Local-LLM-Lab-for-pentesting))* | Examensarbete: egen AI-assistent för pentest- och IT-säkerhetskunskap, med egen sökmotor |
+| [**LLM-server**](https://github.com/SamuelLarsson/Local-LLM-Lab-for-pentesting))* | Examensarbete: egen AI-assistent för pentest- och IT-säkerhetskunskap, med egen sökmotor |
 
 ---
 
